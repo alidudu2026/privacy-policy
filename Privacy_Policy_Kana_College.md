@@ -1,4 +1,4 @@
-Privacy Policy
+## Privacy Policy
 
 This Privacy Policy applies to the mobile application ("Gojuon College") developed to help users learn Japanese Hiragana and Katakana.
 
